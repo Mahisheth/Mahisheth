@@ -22,7 +22,7 @@ Github: [https://github.com/Mahisheth](https://github.com/Mahisheth)<br/>
 
 <!-- GitHub stats - https://github.com/anuraghazra/github-readme-stats -->
 # 📊 Github Stats<br/>
-([![Mahi's GitHub stats](https://github-readme-stats.vercel.app/api?username=Mahisheth&show_icons=true&theme=github_dark)](https://github.com/anuraghazra/github-readme-stats))
+[![GitHub Streak](https://streak-stats.demolab.com?user=Mahisheth&theme=navy-gear&hide_border=true&short_numbers=true&hide_longest_streak=true)](https://git.io/streak-stats)
 
 ---
 [![](https://visitcount.itsvg.in/api?id=Mahisheth&icon=3&color=1)](https://visitcount.itsvg.in)
